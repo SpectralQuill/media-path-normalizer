@@ -1,0 +1,34 @@
+# MediaPathNormalizer configuration
+
+# Dataset
+dataset_csv: "EDIT_DATASET_CSV_HERE.csv"
+instruction: "Normalize this file path for Plex/Jellyfin:"
+
+# Model
+base_model: "meta-llama/Llama-3-8b-instruct"
+tokenizer_model: "meta-llama/Llama-3-8b-instruct"
+output_dir: "media_normalizer_lora"
+
+# Training
+num_train_epochs: 3
+per_device_train_batch_size: 2
+gradient_accumulation_steps: 4
+learning_rate: 3e-4
+fp16: true
+
+# Media paths
+include_root: "C:\\EDIT_MEDIA_FOLDER_HERE"
+exclude_folders:
+  - "C:\\EDIT_EXCLUDE_FOLDER_1_HERE"
+  - "C:\\EDIT_EXCLUDE_FOLDER_2_HERE"
+
+# Logging & metrics
+log_file: "logs/batch_processing.log"
+metrics_dir: "logs/metrics"
+
+# Media file extensions
+video_extensions: [".mp4", ".mkv", ".avi", ".mov"]
+subtitle_extensions: [".srt", ".ass", ".vtt"]
+
+# Rename options
+dry_run: true   # True = only simulate, False = actually rename/move

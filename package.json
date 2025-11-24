@@ -1,0 +1,28 @@
+{
+    "name": "media-path-normalizer",
+    "version": "1.0.0",
+    "description": "",
+    "main": "src/media_path_normalizer_batch.py",
+    "scripts": {
+        "install": "pip install -r requirements.txt",
+        "i": "npm run install",
+        "train": "python src/media_path_normalizer_train.py --train",
+        "predict": "tsx src/media_path_normalizer_predict.ts"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/SpectralQuill/media-path-normalizer.git"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "bugs": {
+        "url": "https://github.com/SpectralQuill/media-path-normalizer/issues"
+    },
+    "homepage": "https://github.com/SpectralQuill/media-path-normalizer#readme",
+    "devDependencies": {
+        "@types/node": "^24.10.1",
+        "tsx": "^4.20.6",
+        "typescript": "^5.9.3"
+    }
+}
